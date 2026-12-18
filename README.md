@@ -2,9 +2,11 @@
 
 **AI/ML Engineer** · Python · TypeScript · scikit-learn · Langfuse
 
-I build AI agents and evaluate machine learning systems. My work explores when a system can act on its own, when it should ask for help, and how to measure the difference.
+I work on AI agents, LLM fine-tuning and model evaluation. My work explores when a system can act on its own, when it should ask for help, and how to measure the difference.
 
-## Featured project
+[Portfolio](https://ishitark.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/rajkumar-mall-12b35b254/)
+
+## Featured projects
 
 ### [TripPilot](https://github.com/ishitark/tripilot) · Travel planning with human approval
 
@@ -13,6 +15,10 @@ Give TripPilot a destination, dates and a budget. It checks weather and places, 
 I use automated checks to catch missing sources, incorrect trip lengths and skipped budget calculations. The evaluation guide explains what those checks can and cannot verify.
 
 [Try the demo](https://tripilot-demo.vercel.app/) · [Read the evaluation guide](https://github.com/ishitark/tripilot/blob/HEAD/pam/EVALS.md)
+
+### [Signal Lab](https://github.com/ishitark/signal-lab) · Explainable SMS classification
+
+[Try the classifier](https://ishitark.github.io/signal-lab/) to see how individual words affect predictions. At the default threshold it caught 136 of 149 spam messages with three false alarms across 1,274 held-out examples.
 
 ## Machine learning experiments
 
